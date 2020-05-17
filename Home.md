@@ -1,1 +1,1 @@
-Welcome to the gb28181 wiki!
+Welcome to GB28181 wiki!
